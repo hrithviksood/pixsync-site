@@ -19,6 +19,9 @@ When the privacy policy changes, update its effective date. Sections to add if t
 - Connection and usage events sent to Honeycomb
 - In-app purchases for PixSync Pro
 - Any Location permission
+- The demo camera, which downloads sample photos from Amazon S3 (PIX-63)
+
+Support page items to add back when they ship: the Wi-Fi-only cameras (PIX-9), iPad (PIX-74), the demo camera (PIX-63) and Settings > About for the version (PIX-68).
 
 ## Hosting
 
