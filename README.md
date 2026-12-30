@@ -16,7 +16,6 @@ Plain HTML with one shared stylesheet, `style.css`. There is no build step: push
 
 When the privacy policy changes, update its effective date. Sections to add if they ship:
 
-- Connection and usage events sent to Honeycomb
 - In-app purchases for PixSync Pro
 - Any Location permission
 - The demo camera, which downloads sample photos from Amazon S3 (PIX-63)
