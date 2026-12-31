@@ -34,7 +34,6 @@ em, .it { font-family: var(--serif); font-style: italic; font-weight: 400; }
 
 /* Masthead */
 .mast { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--line); background: rgba(13, 12, 15, 0.82); backdrop-filter: saturate(140%) blur(14px); -webkit-backdrop-filter: saturate(140%) blur(14px); }
-.mast .wrap, .colophon .wrap { max-width: none; padding: 0 clamp(24px, 4vw, 64px); }
 .mast .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
 .mark { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--paper); }
 .mark img { width: 30px; height: 30px; border-radius: 7px; }
@@ -135,7 +134,7 @@ em, .it { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .close p { margin: 24px auto 0; color: var(--paper-2); font-size: 19px; max-width: 30em; }
 
 /* Colophon */
-.colophon { margin-top: 140px; border-top: 1px solid var(--line); background: var(--ink-2); padding: 44px 0 64px; font-size: 14px; color: var(--muted); }
+.colophon { margin-top: 140px; border-top: 1px solid var(--line); padding: 40px 0 64px; font-size: 14px; color: var(--muted); }
 .colophon .wrap { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto; gap: 48px; align-items: start; }
 .colophon p { margin: 0 0 6px; }
 .colophon .studio { font-family: var(--serif); font-size: 26px; color: var(--paper); line-height: 1.1; margin-bottom: 10px; }
