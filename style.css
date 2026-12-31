@@ -43,6 +43,7 @@ em, .it { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .mark .name { font-family: var(--serif); font-weight: 400; font-size: 26px; letter-spacing: -0.01em; line-height: 1; color: var(--paper); }
 .mark .by { font-size: 13px; color: var(--muted); padding-left: 12px; border-left: 1px solid var(--line-2); line-height: 1; }
 .mark .by:hover { color: var(--paper); }
+.mark .by em { font-size: 1.2em; color: inherit; letter-spacing: 0; }
 .mast nav { display: flex; gap: 22px; font-size: 15px; }
 .mast nav a { text-decoration: none; color: var(--paper-2); }
 .mast nav a:hover, .mast nav a[aria-current="page"] { color: var(--paper); }
