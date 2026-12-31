@@ -14,9 +14,9 @@ The app's About section in Settings links to the privacy and support addresses, 
 
 Plain HTML with one shared stylesheet, `style.css`. There is no build step: push to `main` and Pages publishes it.
 
-- Colours and type follow the app: brand orange `#DE5301`, bright orange `#FF8408`, background `#04070F`, Work Sans.
-- Work Sans is served from `assets/fonts/` (SIL Open Font License, in `OFL.txt`), so the site loads nothing from other sites.
-- The phone screens on the home page are drawn in HTML and CSS from the app's design. The gallery thumbnails are colour gradients, not photos.
+- Colours: warm near-black `#0D0C0F` from the app icon, paper `#ECE8E1`, PixSync orange `#DE5301`.
+- Type: Instrument Serif for headings, Work Sans (the app's typeface) for text. Both are served from `assets/fonts/` under the SIL Open Font License (the `OFL-*.txt` files), so the site loads nothing from other sites.
+- The phone screens on the home page are drawn in HTML and CSS from the app's design. The gallery thumbnails are plain tones, not photos.
 - `assets/og-image.png` is the picture shown when the site is shared on social media or in messages.
 - `robots.txt` and `sitemap.xml` help search engines find the three pages.
 - When the app is on the App Store, replace the two "Coming soon for iPhone" buttons on the home page with the App Store link.
