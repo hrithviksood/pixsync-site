@@ -45,18 +45,60 @@
       <div class="soon"><span class="tag">Coming to iPhone first, then Android</span><span>Enquiries: <a href="mailto:support@pixsync.app">support@pixsync.app</a></span></div>
     </div>
     <div class="scene">
-      <svg class="cam" viewBox="0 0 360 230" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Line drawing of a compact camera">
-  <path d="M40 66h52l10-14h44l10 14h164a20 20 0 0 1 20 20v104a20 20 0 0 1-20 20H40a20 20 0 0 1-20-20V86a20 20 0 0 1 20-20z"/>
-  <path d="M20 96h46a14 14 0 0 1 14 14v58a14 14 0 0 1-14 14H20"/>
-  <rect x="268" y="44" width="40" height="14" rx="6"/>
-  <rect x="208" y="48" width="34" height="10" rx="4"/>
-  <circle cx="208" cy="140" r="52"/>
-  <circle cx="208" cy="140" r="34"/>
-  <path d="M208 120a20 20 0 0 1 20 20"/>
-  <rect x="290" y="82" width="34" height="16" rx="5"/>
-  <circle cx="122" cy="88" r="4" fill="currentColor" stroke="none"/>
+      <div class="cams-art"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="cam-compact" viewBox="-4 -4 208 136" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="0" y="22" width="196" height="104" rx="14"/>
+      <path d="M0 44h26a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10H0"/>
+      <circle cx="120" cy="74" r="32"/><circle cx="120" cy="74" r="20"/><path d="M120 62a12 12 0 0 1 12 12"/>
+      <rect x="150" y="10" width="28" height="10" rx="4"/><rect x="112" y="12" width="22" height="8" rx="3"/>
+      <rect x="162" y="36" width="22" height="11" rx="3"/>
+    </symbol>
+    <symbol id="cam-range" viewBox="-4 -4 218 136" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="0" y="24" width="210" height="102" rx="10"/>
+      <path d="M0 46h210"/>
+      <rect x="16" y="54" width="38" height="22" rx="3"/><rect x="170" y="56" width="20" height="11" rx="2"/>
+      <circle cx="108" cy="86" r="30"/><circle cx="108" cy="86" r="19"/><circle cx="108" cy="86" r="6"/>
+      <rect x="136" y="8" width="30" height="16" rx="4"/><rect x="174" y="12" width="22" height="12" rx="4"/><rect x="74" y="16" width="36" height="8" rx="2"/>
+    </symbol>
+    <symbol id="cam-body" viewBox="-4 -4 228 146" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 40h62l12-26h52l12 26h62a10 10 0 0 1 10 10v78a10 10 0 0 1-10 10H10a10 10 0 0 1-10-10V50a10 10 0 0 1 10-10z"/>
+      <path d="M0 56h24a10 10 0 0 1 10 10v48a10 10 0 0 1-10 10H0"/>
+      <circle cx="122" cy="90" r="42"/><circle cx="122" cy="90" r="30"/><circle cx="122" cy="90" r="12"/>
+      <rect x="112" y="22" width="20" height="8" rx="2"/><rect x="168" y="28" width="26" height="8" rx="3"/>
+    </symbol>
+  </defs>
 </svg>
-      <div class="trail" aria-hidden="true"></div>
+<svg class="flow wide" viewBox="0 0 640 520" role="img" aria-label="Line drawings of three different cameras, each sending photos to the PixSync app">
+  <g class="routes">
+    <path id="r1" d="M222 92 C 430 92, 470 260, 640 260"/>
+    <path id="r2" d="M232 270 C 430 270, 470 260, 640 260"/>
+    <path id="r3" d="M244 448 C 430 448, 470 260, 640 260"/>
+  </g>
+  <use href="#cam-compact" x="16" y="24" width="208" height="136"/>
+  <use href="#cam-range" x="14" y="202" width="218" height="136"/>
+  <use href="#cam-body" x="12" y="372" width="228" height="146"/>
+  <g class="pulses">
+    <circle r="5"><animateMotion dur="3.2s" repeatCount="indefinite" begin="0s"><mpath href="#r1"/></animateMotion></circle>
+    <circle r="5"><animateMotion dur="3.2s" repeatCount="indefinite" begin="1.05s"><mpath href="#r2"/></animateMotion></circle>
+    <circle r="5"><animateMotion dur="3.2s" repeatCount="indefinite" begin="2.1s"><mpath href="#r3"/></animateMotion></circle>
+  </g>
+</svg>
+<svg class="flow tall" viewBox="0 0 655 330" role="img" aria-label="Line drawings of three different cameras, each sending photos to the PixSync app">
+  <g class="routes">
+    <path id="t1" d="M102 158 C 102 250, 327.5 230, 327.5 330"/>
+    <path id="t2" d="M318 158 C 318 250, 327.5 230, 327.5 330"/>
+    <path id="t3" d="M540 158 C 540 250, 327.5 230, 327.5 330"/>
+  </g>
+  <use href="#cam-compact" x="6" y="23.8" width="195.5" height="127.8"/>
+  <use href="#cam-range" x="215.5" y="23.8" width="204.9" height="127.8"/>
+  <use href="#cam-body" x="434.4" y="12.5" width="214.3" height="137.2"/>
+  <g class="pulses">
+    <circle r="7"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0s"><mpath href="#t1"/></animateMotion></circle>
+    <circle r="7"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0.85s"><mpath href="#t2"/></animateMotion></circle>
+    <circle r="7"><animateMotion dur="2.6s" repeatCount="indefinite" begin="1.7s"><mpath href="#t3"/></animateMotion></circle>
+  </g>
+</svg></div>
       <div class="phone " role="img" aria-label="PixSync's Home screen, listing three cameras"><div class="viewport"><div class="island"></div><div class="screen" aria-hidden="true"><div class="app"><div class="status"><span>9:41</span><span class="icons"><svg width="18" height="12" viewBox="0 0 18 12" fill="#f8f8f8"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg width="26" height="13" viewBox="0 0 26 13" fill="none"><rect x="0.5" y="0.5" width="22" height="12" rx="3.5" stroke="#f8f8f8" opacity=".5"/><rect x="2" y="2" width="17" height="9" rx="2" fill="#f8f8f8"/><rect x="24" y="4" width="2" height="5" rx="1" fill="#f8f8f8" opacity=".5"/></svg></span></div><div class="head"><div><p class="hi">Good evening</p><p class="title">Your cameras</p></div><div class="btns"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div></div><div class="content"><div class="card green"><div class="row"><div class="ring" style="width:48px;height:48px"><svg width="48" height="48" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="#1e293b" stroke-width="4"/><circle cx="24" cy="24" r="20" fill="none" stroke="#22c55e" stroke-width="4" stroke-linecap="round" stroke-dasharray="84.2 125.66"/></svg><b style="color:#f8f8f8">67%</b></div><div class="name"><p class="n">GR IIIx</p><p class="b">Ricoh</p></div><span class="pill pill-green"><span class="dot"></span>Connected · Wi&#8209;Fi</span></div><div class="stats"><div class="stat"><b>420</b><span>Shots left</span></div><div class="stat"><b>1h 32m</b><span>Video left</span></div><div class="stat"><b style="color:#ff8408">1,204</b><span>Not saved</span></div></div><div class="actions"><span class="chip orange"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></svg>Gallery</span></div></div><div class="card amber"><div class="row"><div class="ring" style="width:48px;height:48px"><svg width="48" height="48" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="#1e293b" stroke-width="4"/><circle cx="24" cy="24" r="20" fill="none" stroke="#f5880b" stroke-width="4" stroke-linecap="round" stroke-dasharray="60.3 125.66"/></svg><b style="color:#f8f8f8">48%</b></div><div class="name"><p class="n">K-3 Mark III</p><p class="b">Pentax</p></div><span class="pill pill-amber"><span class="dot"></span>Connected · Bluetooth</span></div><div class="actions"><span class="chip"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.86a10 10 0 0 1 14 0"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/></svg>Connect to Wi&#8209;Fi</span></div></div><div class="card quiet"><div class="row"><div class="ring" style="width:44px;height:44px"><svg width="44" height="44" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="#1e293b" stroke-width="4"/><circle cx="24" cy="24" r="20" fill="none" stroke="#39496b" stroke-width="4" stroke-linecap="round" stroke-dasharray="56.5 125.66"/></svg><b style="color:#bdbdbd">45%</b></div><div class="name"><p class="n" style="font-size:16px;color:#ededed">GR III</p><p class="b">Ricoh</p></div><span class="pill pill-grey"><span class="dot"></span>Not nearby</span></div><div><p class="small">812 shots left · 1,400 photos</p><p class="tiny">As of 21 hours ago</p></div></div></div><div class="tabs"><span class="on"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Home</span><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></svg>Gallery</span><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Downloads<i class="badge">3</i></span></div></div></div></div></div>
     </div>
   </div>
@@ -146,6 +188,7 @@
       <div><h2>Supported cameras.</h2></div>
     </div>
     <ul class="cams">
+      <li><span class="model"><small>RICOH</small>GR IV</span><span class="how">Bluetooth</span></li><li><span class="model"><small>RICOH</small>GR IV HDF</span><span class="how">Bluetooth</span></li><li><span class="model"><small>RICOH</small>GR IV Monochrome</span><span class="how">Bluetooth</span></li><li><span class="model"><small>RICOH</small>GR IVx</span><span class="how">Bluetooth</span></li><li><span class="model"><small>RICOH</small>GR IVx Monochrome</span><span class="how">Bluetooth</span></li>
       <li><span class="model"><small>RICOH</small>GR III</span><span class="how">Bluetooth</span></li><li><span class="model"><small>RICOH</small>GR III HDF</span><span class="how">Bluetooth</span></li><li><span class="model"><small>RICOH</small>GR IIIx</span><span class="how">Bluetooth</span></li><li><span class="model"><small>RICOH</small>GR IIIx HDF</span><span class="how">Bluetooth</span></li>
       <li><span class="model"><small>RICOH</small>GR II</span><span class="how">Wi-Fi</span></li><li><span class="model"><small>RICOH</small>G900 SE</span><span class="how">Wi-Fi</span></li><li><span class="model"><small>RICOH</small>WG-M2</span><span class="how">Wi-Fi</span></li>
       <li><span class="model"><small>PENTAX</small>K-3 Mark III</span><span class="how">Bluetooth</span></li><li><span class="model"><small>PENTAX</small>K-3 Mark III Monochrome</span><span class="how">Bluetooth</span></li>
