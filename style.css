@@ -147,7 +147,7 @@ em, .it { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .colophon { margin-top: 140px; background: var(--ink-2); border-top: 1px solid var(--line); padding: 26px 0 30px; font-size: 13px; line-height: 1.55; color: var(--muted); }
 .colophon p { margin: 0; }
 .colophon-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
-.colophon .studio { font-family: var(--serif); font-size: 21px; line-height: 1; color: var(--paper); text-decoration: none; }
+.colophon .studio { font-family: var(--serif); font-style: italic; font-size: 21px; line-height: 1; color: var(--paper); text-decoration: none; }
 .colophon .studio-line { color: var(--paper-2); }
 .colophon .copy { margin-left: auto; }
 .colophon-base { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px 48px; padding-top: 16px; align-items: start; }
@@ -267,3 +267,30 @@ em, .it { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .road .detail { color: var(--paper-2); }
 .road .state { font-size: 13px; color: var(--orange-text); white-space: nowrap; }
 @media (max-width: 720px) { .road li { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 16px; } .road .detail { grid-column: 1 / -1; grid-row: 2; } }
+
+/* Link underline: a thin line that draws in from the left */
+.mast nav a, .mark .by, .colophon a {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  padding-bottom: 3px;
+  transition: background-size 200ms ease, color 200ms ease;
+}
+.mark .by { background-origin: content-box; background-position: 0 calc(100% + 3px); }
+.mast nav a:hover, .mast nav a:focus-visible, .mast nav a[aria-current="page"],
+.mark .by:hover, .mark .by:focus-visible,
+.colophon a:hover, .colophon a:focus-visible { background-size: 100% 1px; }
+main a {
+  text-decoration: none;
+  background-image: linear-gradient(var(--orange-text), var(--orange-text)), linear-gradient(var(--orange), var(--orange));
+  background-repeat: no-repeat;
+  background-size: 0% 1px, 100% 1px;
+  background-position: 0 100%, 0 100%;
+  padding-bottom: 2px;
+  transition: background-size 200ms ease, color 200ms ease;
+}
+main a:hover, main a:focus-visible { background-size: 100% 1px, 100% 1px; }
+@media (prefers-reduced-motion: reduce) {
+  .mast nav a, .mark .by, .colophon a, main a { transition: none; }
+}
