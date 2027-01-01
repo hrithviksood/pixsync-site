@@ -189,7 +189,6 @@ em, .it { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .app .status { height: 54px; padding: 18px 32px 0 40px; display: flex; justify-content: space-between; font-size: 16px; font-weight: 600; color: #f8f8f8; }
 .app .status .icons { display: flex; gap: 6px; align-items: center; }
 .app .head { padding: 2px 16px 14px; display: flex; align-items: flex-end; justify-content: space-between; }
-.app .head .hi { font-size: 16px; color: #bdbdbd; }
 .app .head .title { font-size: 32px; line-height: 40px; font-weight: 700; letter-spacing: -0.5px; color: #f8f8f8; }
 .app .head .btns { display: flex; gap: 16px; color: #ededed; padding-bottom: 8px; }
 .app .content { padding: 0 16px; display: flex; flex-direction: column; gap: 12px; }
