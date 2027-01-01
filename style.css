@@ -314,3 +314,6 @@ main a:hover, main a:focus-visible { background-size: 100% 1px, 100% 1px; }
 @media (max-width: 820px) { .mast nav a[href="#features"], .mast nav a[href="#privacy"] { display: none; } }
 @media (max-width: 600px) { .mast nav a:not(.btn-sm) { display: none; } .mast nav a.btn-sm { padding: 8px 14px; } }
 .join-card .beta-btn { margin-top: 28px; }
+.beta-note.ok { color: #22c55e; }
+.beta-note.err { color: var(--orange-text); }
+.beta button:disabled { opacity: 0.7; cursor: default; }

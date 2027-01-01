@@ -44,8 +44,13 @@
     <h1>Your camera, kept close.</h1>
     <p class="sub">PixSync pairs with your camera over Bluetooth, shows you everything on the card, and brings photos and video to your phone over the camera&rsquo;s own Wi-Fi. No cable, no card reader.</p>
     <div class="hero-cta">
-      <a class="beta-btn" href="mailto:support@pixsync.app?subject=Join%20the%20PixSync%20beta">Join the beta</a>
-      <p class="beta-note">Email us and we will let you know when the beta opens.</p>
+      <form class="beta" id="hero-beta" action="https://app.loops.so/api/newsletter-form/cmycb96wx08ve0k277on4kdt9" method="post" aria-describedby="hero-beta-note">
+        <input type="hidden" name="source" value="pixsync.app hero">
+        <label class="vh" for="hero-beta-email">Email address</label>
+        <input id="hero-beta-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        <button type="submit">Join the beta</button>
+      </form>
+      <p class="beta-note" id="hero-beta-note" aria-live="polite">We will write only about PixSync, and you can unsubscribe at any time. <a href="/privacy/#mailing-list">How we handle your email</a>.</p>
     </div>
     <p class="platform"><span class="dot" aria-hidden="true"></span>Coming to iPhone first, then Android</p>
   </div>
@@ -225,8 +230,13 @@
       <img src="/assets/icon-192.png" alt="" width="88" height="88">
       <h2>Join the PixSync beta.</h2>
       <p>The beta opens on iPhone first. Leave your email and we will write when it is ready.</p>
-      <a class="beta-btn" href="mailto:support@pixsync.app?subject=Join%20the%20PixSync%20beta">Join the beta</a>
-      <p class="beta-note">Email us and we will let you know when the beta opens.</p>
+      <form class="beta" id="end-beta" action="https://app.loops.so/api/newsletter-form/cmycb96wx08ve0k277on4kdt9" method="post" aria-describedby="end-beta-note">
+        <input type="hidden" name="source" value="pixsync.app join">
+        <label class="vh" for="end-beta-email">Email address</label>
+        <input id="end-beta-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        <button type="submit">Join the beta</button>
+      </form>
+      <p class="beta-note" id="end-beta-note" aria-live="polite">We will write only about PixSync, and you can unsubscribe at any time. <a href="/privacy/#mailing-list">How we handle your email</a>.</p>
     </div>
   </div>
 </section>
@@ -250,6 +260,37 @@
     </div>
   </div>
 </footer>
+<script>
+document.querySelectorAll("form.beta").forEach(function (form) {
+  var note = document.getElementById(form.getAttribute("aria-describedby"));
+  var button = form.querySelector("button");
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    var body = new URLSearchParams(new FormData(form)).toString();
+    button.disabled = true;
+    button.textContent = "Joining\u2026";
+    fetch(form.action, { method: "POST", body: body, headers: { "Content-Type": "application/x-www-form-urlencoded" } })
+      .then(function (response) {
+        if (response.status === 429) throw new Error("busy");
+        return response.json();
+      })
+      .then(function (data) {
+        if (!data.success) throw new Error(data.message || "error");
+        form.hidden = true;
+        note.classList.add("ok");
+        note.textContent = "Thank you. Check your inbox for an email to confirm your address.";
+      })
+      .catch(function (error) {
+        button.disabled = false;
+        button.textContent = "Join the beta";
+        note.classList.add("err");
+        note.textContent = error.message === "busy"
+          ? "Too many attempts just now. Please try again in a minute."
+          : "That didn\u2019t go through. Check the address and try again, or write to support@pixsync.app.";
+      });
+  });
+});
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "73e98843d6cc425d99495938cd974890"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
