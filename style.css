@@ -335,6 +335,20 @@ main a:hover, main a:focus-visible { background-size: 100% 1px, 100% 1px; }
   .mast nav a, .mark .by, .colophon a, main a { transition: none; }
 }
 
+/* His name: a faint line in the text colour at rest, a full line drawn in from the left on hover and focus */
+a.person, main a.person, .colophon a.person {
+  color: inherit;
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor), linear-gradient(color-mix(in srgb, currentColor 35%, transparent), color-mix(in srgb, currentColor 35%, transparent));
+  background-repeat: no-repeat;
+  background-size: 0% 1px, 100% 1px;
+  background-position: 0 100%, 0 100%;
+  padding-bottom: 2px;
+  transition: background-size 200ms ease;
+}
+a.person:hover, a.person:focus-visible, main a.person:hover, main a.person:focus-visible, .colophon a.person:hover, .colophon a.person:focus-visible { color: inherit; background-size: 100% 1px, 100% 1px; }
+@media (prefers-reduced-motion: reduce) { a.person, main a.person, .colophon a.person { transition: none; } }
+
 /* Header button */
 .mast nav a.btn-sm { padding: 8px 16px; border-radius: 999px; background: #c94a00; color: #fff; font-weight: 600; }
 .mast nav a.btn-sm:hover, .mast nav a.btn-sm:focus-visible { background: var(--orange); color: #fff; }
