@@ -114,6 +114,8 @@ main a.beta-btn { background-image: none; padding-bottom: 0; }
 .feature p { margin: 0 28px 30px; color: var(--paper-2); font-size: 16px; line-height: 1.6; }
 .shot { height: 380px; overflow: hidden; display: flex; justify-content: center; padding-top: 36px; background: radial-gradient(ellipse at 50% 0%, rgba(222, 83, 1, 0.14), transparent 70%); border-bottom: 1px solid var(--line); }
 .phone-crop .phone { --s: 0.68; }
+.shot.phone-crop { position: relative; }
+.shot.phone-crop::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 48px; background: linear-gradient(to bottom, transparent, var(--ink-2) 90%); pointer-events: none; }
 .ui-crop { padding: 36px 20px 0; }
 .ui { --s: 0.78; width: calc(393px * var(--s)); flex: none; }
 .ui .app { width: 393px; height: auto; background: transparent; transform: scale(var(--s)); transform-origin: 0 0; }
@@ -299,9 +301,6 @@ main a.beta-btn { background-image: none; padding-bottom: 0; }
 .t7 { background: #8e877e url("/assets/photos/t7.jpg") center / cover no-repeat; }
 .t8 { background: #1b1a19 url("/assets/photos/t8.jpg") center / cover no-repeat; }
 .t9 { background: #66605a url("/assets/photos/t9.jpg") center / cover no-repeat; }
-.t10 { background: #4a4540 url("/assets/photos/t10.jpg") center / cover no-repeat; }
-.t11 { background: #23211f url("/assets/photos/t11.jpg") center / cover no-repeat; }
-.t12 { background: #77716a url("/assets/photos/t12.jpg") center / cover no-repeat; }
 
 
 /* Link underline: a thin line that draws in from the left */
