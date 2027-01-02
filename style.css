@@ -290,9 +290,18 @@ main a.beta-btn { background-image: none; padding-bottom: 0; }
 .app .summary span { font-size: 13px; color: #bdbdbd; }
 
 /* Plain tones stand in for photos */
-.t1 { background: #3a3631; } .t2 { background: #5b554d; } .t3 { background: #23211f; } .t4 { background: #77716a; }
-.t5 { background: #2e2c2a; } .t6 { background: #4a4540; } .t7 { background: #8e877e; } .t8 { background: #1b1a19; }
-.t9 { background: #66605a; }
+.t1 { background: #3a3631 url("/assets/photos/t1.jpg") center / cover no-repeat; }
+.t2 { background: #5b554d url("/assets/photos/t2.jpg") center / cover no-repeat; }
+.t3 { background: #23211f url("/assets/photos/t3.jpg") center / cover no-repeat; }
+.t4 { background: #77716a url("/assets/photos/t4.jpg") center / cover no-repeat; }
+.t5 { background: #2e2c2a url("/assets/photos/t5.jpg") center / cover no-repeat; }
+.t6 { background: #4a4540 url("/assets/photos/t6.jpg") center / cover no-repeat; }
+.t7 { background: #8e877e url("/assets/photos/t7.jpg") center / cover no-repeat; }
+.t8 { background: #1b1a19 url("/assets/photos/t8.jpg") center / cover no-repeat; }
+.t9 { background: #66605a url("/assets/photos/t9.jpg") center / cover no-repeat; }
+.t10 { background: #4a4540 url("/assets/photos/t10.jpg") center / cover no-repeat; }
+.t11 { background: #23211f url("/assets/photos/t11.jpg") center / cover no-repeat; }
+.t12 { background: #77716a url("/assets/photos/t12.jpg") center / cover no-repeat; }
 
 
 /* Link underline: a thin line that draws in from the left */
